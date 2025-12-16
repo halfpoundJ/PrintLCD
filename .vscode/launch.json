@@ -1,0 +1,24 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Microcontroller - J-Link",
+            "cwd": "${workspaceFolder}",
+            "executable": "${command:cmake.launchTargetPath}",
+            "request": "launch",
+            "type": "cortex-debug",
+            "runToEntryPoint": "main",
+            "servertype": "jlink",
+            "serverpath": "JLinkGDBServerCL.exe",
+            "device": "STM32F446RE",
+            "interface": "swd",
+            "serialNumber": "",
+            "svdFile": "STM32F4xx.svd",
+            "v1": false,
+            "showDevDebugOutput": "both"
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+r
+erase
+loadbin build/Debug/printlcd.bin, 0x08000000
+verifybin build//Debug/printlcd.bin, 0x08000000
+r
+go
+q
